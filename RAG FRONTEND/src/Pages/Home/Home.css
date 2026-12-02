@@ -1,0 +1,99 @@
+.home-container {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* HERO */
+.hero-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero-section h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.hero-section p {
+  max-width: 700px;
+  margin: 10px auto 20px auto;
+  font-size: 15px;
+}
+
+.doc-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* GRID */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.home-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-card:hover {
+  transform: translateY(-5px);
+}
+
+/* FEATURES */
+.features-section {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* HOW IT WORKS */
+.how-section {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.steps {
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 2;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}

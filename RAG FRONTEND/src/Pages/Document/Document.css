@@ -1,0 +1,59 @@
+.doc-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-header {
+  padding: 14px 18px;
+  font-weight: 600;
+}
+
+.doc-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Upload Card */
+.upload-card {
+  padding: 16px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Button */
+.upload-card button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Table */
+.table-card {
+  padding: 16px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.doc-table th,
+.doc-table td {
+  border: 1px solid;
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.doc-table tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.03);
+}
